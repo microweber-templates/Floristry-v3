@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Floristry — identity styles (standalone Base child)
+   Palette ported from the legacy Floristry design-vars:
+     primary  #f4a261 (sandy orange)   secondary #FF5E00
+     hover    #e76f51 (terracotta)     text      #212529
+   Everything is scoped under body.Floristry so it cannot leak into admin/other
+   templates. Design tokens themselves live in design-styles/design-vars.css.
+   ========================================================================== */
+
+body.Floristry {
+    font-family: Jost, sans-serif;
+    color: #212529;
+    background-color: #ffffff;
+}
+
+body.Floristry h1,
+body.Floristry h2,
+body.Floristry h3,
+body.Floristry h4,
+body.Floristry h5,
+body.Floristry h6 {
+    font-family: Jost, sans-serif;
+    color: #212529;
+}
+
+body.Floristry a {
+    color: #f4a261;
+}
+
+body.Floristry a:hover {
+    color: #e76f51;
+}
+
+/* ---- Masthead ---------------------------------------------------------- */
+body.Floristry .floristry-header {
+    background-color: #ffffff;
+}
+
+body.Floristry .floristry-header .navigation-holder {
+    position: relative;
+    z-index: 5;
+}
+
+body.Floristry .mw-header-sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+/* ---- Buttons (sandy-orange brand) -------------------------------------- */
+body.Floristry .btn-primary {
+    background-color: #f4a261;
+    border-color: #f4a261;
+    color: #ffffff;
+    border-radius: 33px;
+}
+
+body.Floristry .btn-primary:hover,
+body.Floristry .btn-primary:focus {
+    background-color: #e76f51;
+    border-color: #e76f51;
+    color: #ffffff;
+}
+
+body.Floristry .btn-square {
+    border-radius: 6px;
+}
+
+/* ---- Gallery cube wrapper (used by gallery layout skins) --------------- */
+body.Floristry .cube-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body.Floristry .cube-wrapper img {
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    height: 100% !important;
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+}
+
+@media (min-width: 500px) {
+    body.Floristry .cube-wrapper {
+        margin-bottom: 15px;
+    }
+}
+
+/* ---- Content / editable region ----------------------------------------- */
+body.Floristry .edit.main-content {
+    min-height: 200px;
+}
+
+/* ---- Footer skin helpers (ported from legacy custom.css) --------------- */
+body.Floristry .footer-skin-default ul li a {
+    color: #2b2b2b;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+body.Floristry .footer-skin-link ul,
+body.Floristry .footer_skin ul {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0;
+    list-style-type: none;
+}
+
+body.Floristry .footer-skin-link ul li a {
+    padding: 0 10px !important;
+    color: #919191 !important;
+}
+
+body.Floristry .footer_skin ul li a {
+    padding: 0 10px !important;
+}
+
+/* ---- Back-to-top ------------------------------------------------------- */
+body.Floristry #to-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1040;
+    width: 44px;
+    height: 44px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}

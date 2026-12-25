@@ -1,0 +1,11 @@
+{
+    "name": "Floristry",
+    "alias": "floristry",
+    "description": "Floristry \u2014 a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Floristry\\Providers\\FloristryTemplateServiceProvider"
+    ],
+    "files": []
+}
